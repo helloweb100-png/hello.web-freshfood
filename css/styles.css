@@ -323,11 +323,11 @@ address { font-style: normal; }
   animation: breathe 2.2s ease-in-out infinite;
 }
 
-/* Emblema del logo con fondo transparente (derivado de logo.jpeg, ver img/) */
+/* Insignia circular del logo con fondo transparente (img/logo-got.webp) */
 .logo-mark {
   --w: 56px;
-  display: block; flex: none; width: var(--w); aspect-ratio: 320 / 262;
-  background: url("../img/logo-mark.webp") center / contain no-repeat;
+  display: block; flex: none; width: var(--w); aspect-ratio: 1;
+  background: url("../img/logo-got.webp") center / contain no-repeat;
 }
 .loader__mark { --w: 112px; animation: logoIn 1s var(--ease) .2s both; }
 
@@ -375,7 +375,7 @@ address { font-style: normal; }
 .nav.is-scrolled .nav__island { background: rgba(10, 10, 12, .88); }
 
 .nav__brand { display: inline-flex; align-items: center; gap: 12px; }
-.nav__mark { --w: 46px; }
+.nav__mark { --w: 44px; }
 .nav__word {
   font-family: var(--font-display); font-weight: 800; font-style: italic; font-stretch: 125%;
   font-size: 1.05rem; line-height: 1; letter-spacing: .01em; color: #fff; white-space: nowrap;
@@ -981,7 +981,7 @@ address { font-style: normal; }
   background: var(--ink-900); border: 2px solid var(--amber);
   box-shadow: 0 0 0 6px rgba(255, 179, 15, .15), 0 0 30px rgba(255, 106, 16, .5);
 }
-.timeline__head .logo-mark { --w: 30px; }
+.timeline__head .logo-mark { --w: 34px; }
 .has-tl .timeline__head { display: grid; }
 
 .tstep { position: relative; padding-bottom: 56px; }
@@ -1137,7 +1137,7 @@ address { font-style: normal; }
 }
 .footer__top { display: grid; gap: 44px; }
 .footer__brand { display: grid; gap: 20px; max-width: 360px; }
-.footer__logo { width: 230px; height: auto; }
+.footer__logo { width: 200px; height: auto; }
 .footer__brand p { color: var(--muted-dark); line-height: 1.55; }
 .footer__h { margin-bottom: 18px; font-family: var(--font-mono); font-size: .75rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--amber); }
 .footer__nav ul { display: grid; gap: 10px; }
